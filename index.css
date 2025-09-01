@@ -1,0 +1,107 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: #fff;
+      }
+
+      header {
+        padding: 40px 20px 20px 20px;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 3.2rem;
+        margin-bottom: 12px;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+      }
+
+      header p {
+        font-size: 1.2rem;
+        color: #ddd;
+        margin-bottom: 50px;
+      }
+
+      .button-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+        max-width: 1000px;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      .cipher-btn {
+        padding: 14px 28px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        color: #333;
+        background: #f1f1f1;
+        transition: all 0.3s ease;
+        box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25);
+        min-width: 220px;
+        text-align: center;
+      }
+
+      .cipher-btn:hover {
+        background: #2a5298;
+        color: #fff;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.35);
+      }
+
+      .cipher-btn:active {
+        transform: scale(0.95);
+      }
+
+      footer {
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.2);
+        font-size: 0.9rem;
+        position: static;
+        margin-top: auto;
+      }
+
+      @media screen and (max-width: 768px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        header p {
+          font-size: 1rem;
+        }
+
+        .button-container {
+          flex-direction: column;
+          gap: 15px;
+        }
+
+        .cipher-btn {
+          width: 100%;
+          max-width: 300px;
+          margin: 0 auto;
+          font-size: 1rem;
+          padding: 12px 20px;
+        }
+      }

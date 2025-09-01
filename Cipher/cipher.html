@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cipher</title>
+  <link rel="stylesheet" href="/Cipher/cipher.css">
+</head>
+<body>
+  <header>
+    <h1 id="cipher-title">Cipher</h1>
+  </header>
+
+  <main>
+    <div class="text-container">
+      <div class="input-section">
+        <h2>Original Message</h2>
+        <textarea id="input-text" placeholder="Enter your text..."></textarea>
+      </div>
+
+      <div class="output-section">
+        <h2>Output Message</h2>
+        <textarea id="output-text" placeholder="Encrypted or Decrypted text will appear here..." readonly></textarea>
+      </div>
+    </div>
+
+    <div id="key-section"></div>
+
+    <div class="buttons">
+      <button onclick="encrypt()">Encrypt</button>
+      <button onclick="decrypt()">Decrypt</button>
+      <button onclick="reset()">Reset</button>
+    </div>
+  </main>
+
+  <script src="/Cipher/cipher.js"></script>
+</body>
+</html>
